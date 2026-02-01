@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Listing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Product Listing</h1>
+
+<div class="controls">
+    <select id="sortSelect">
+        <option value="">Sort By</option>
+        <option value="priceAsc">Price: Low to High</option>
+        <option value="priceDesc">Price: High to Low</option>
+        <option value="nameAsc">Name: A to Z</option>
+        <option value="nameDesc">Name: Z to A</option>
+        <option value="ratingAsc">Rating: Low to High</option>
+        <option value="ratingDesc">Rating: High to Low</option>
+    </select>
+
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Clothing">Clothing</option>
+        <option value="Books">Books</option>
+        <option value="Accessories">Accessories</option>
+    </select>
+</div>
+
+<div class="products" id="productContainer"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
